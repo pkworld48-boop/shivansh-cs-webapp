@@ -395,7 +395,7 @@ if not st.session_state.ogl_df.empty:
         ax.set_xticks([])
         
         lbl_1 = "Design Top Elev (m)" if include_crust else "Proposed Elev (m)"
-        the_table = ax.table(cellText=cell_text, rowLabels=[lbl_1, "OGL Elev (m)", "Offset (m)"], loc='bottom', bbox=[0, -0.65, 1, 0.65])
+        the_table = ax.table(cellText=cell_text, rowLabels=[lbl_1, "OGL Elev (m)", "Offset (m)"], loc='bottom', bbox=[0, -0.75, 1, 0.75])
         the_table.auto_set_font_size(False)
         the_table.set_fontsize(8)
         for (row, col), cell in the_table.get_celld().items():
